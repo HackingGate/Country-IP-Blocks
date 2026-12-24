@@ -1,4 +1,4 @@
-2|afrinic|20261222|10069|00000000|20261222|00000
+2|afrinic|20261223|10069|00000000|20261223|00000
 afrinic|*|asn|*|2809|summary
 afrinic|*|ipv4|*|5553|summary
 afrinic|*|ipv6|*|1707|summary
